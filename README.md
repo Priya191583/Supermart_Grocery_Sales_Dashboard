@@ -59,7 +59,7 @@ The dataset does not contain cancelled orders, returned orders or order status i
 
 ## 5. Dashboard Preview
 
-![Supermart Grocery Sales Dashboard](screenshots/dashboard.png)
+![Supermart Grocery Sales Dashboard](screenshot/dashboard.png)
 
 ## 6. Key Findings
 
