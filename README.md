@@ -1,87 +1,101 @@
-The Supermart Grocery Sales Dashboard is an interactive Excel-based data analytics project designed to analyze grocery sales, profitability, product performance, discount impact, and geographical trends.
+# Supermart Grocery Sales Dashboard
+**Name:** V Priya
+**Tool Used:** Microsoft Excel  
+**Project Type:** Data Analytics Dashboard
 
-The dashboard transforms raw retail sales data into meaningful business insights using PivotTables, PivotCharts, KPI cards, and interactive slicers.
+## 1. Project Overview
 
-🎯 Project Objectives
+The Supermart Grocery Sales Dashboard is an Excel-based data analysis project designed to understand the supermarket's sales and profit performance. It helps analyse product categories, subcategories, regional performance, discounts and sales trends through interactive charts, KPI cards and slicers.
 
-Analyze overall sales and profit performance.
+## 2. Dataset
 
-Identify top-performing product categories and sub-categories.
+The project uses the Supermart Grocery Sales Retail Analytics Dataset.
 
-Understand the relationship between discounts and profit.
+- **Total Records:** 9,994
+- **Total Columns:** 11
+- **Date Range:** 2 January 2015 – 30 December 2018
+- **Tool Used:** Microsoft Excel
 
-Compare sales performance across regions, states, and cities.
+The dataset contains Order ID, Customer Name, Category, Sub Category, City, Order Date, Region, Sales, Discount, Profit and State.
 
-Identify high-sales but low-profit products and locations.
+The analysis covers:
+- Overall sales and profit performance.
+- Category and subcategory performance.
+- Profit and discount analysis.
+- Geographic performance by region, city and state.
 
-🛠️ Tools & Technologies
+## 3. Data Preparation
 
-Microsoft Excel
+The original dataset was preserved without modifying the source file.
 
-PivotTables
+Data checks performed:
+- Checked for missing values.
+- Checked for duplicate records.
+- Reviewed column names and data types.
+- Reviewed the Order Date formats for monthly trend analysis.
 
-PivotCharts
+No missing values or exact duplicate rows were found.
 
-Excel Formulas
+The original Order Date values were retained. Any date helper used for grouping was kept separate from the original source data.
 
-Slicers
+The dataset does not contain cancelled orders, returned orders or order status information. Therefore, these records and rates could not be analysed.
 
-Data Cleaning
+## 4. KPI Definitions
 
-Data Visualization
+- **Total Sales:** Sum of all values in the Sales column.
+- **Total Profit:** Sum of all values in the Profit column.
+- **Total Orders:** Count of unique Order IDs.
+- **Profit Margin (%):** (Total Profit / Total Sales) × 100.
 
-📊 Key Performance Indicators (KPIs)
+### Main KPI Results
 
-Total Sales: ₹1.50 Crore
+| KPI | Result |
+|---|---:|
+| Total Sales | ₹1,49,56,982 |
+| Total Profit | ₹37,47,121.20 |
+| Total Orders | 9,994 |
+| Profit Margin | 25.05% |
 
-Total Profit: ₹37.47 Lakh
+## 5. Dashboard Preview
 
-Total Orders/Records: 9,994
+![Supermart Grocery Sales Dashboard](screenshots/dashboard.png)
 
-Average Discount: 22.68%
+## 6. Key Findings
 
-📈 Dashboard Features
+1. Total sales were ₹1.50 crore, with a total profit of ₹37.47 lakh.
+2. Eggs, Meat & Fish recorded the highest category sales.
+3. Snacks generated the highest category profit.
+4. West was the highest-performing region in sales and profit.
+5. Sales increased every year and reached their highest level in 2018.
 
-Interactive KPI cards.
+## 7. Recommendations
 
-Category-wise sales analysis.
+1. Maintain sufficient stock of high-performing categories such as Eggs, Meat & Fish and Snacks.
+2. Review pricing and costs for lower-margin subcategories such as Spices and Chicken.
+3. Focus on improving sales in regions with lower performance.
+4. Monitor monthly sales and profit to understand business growth.
+5. Review discount strategies to improve profitability.
 
-Monthly sales trend analysis.
+## 8. How to Use the Dashboard
 
-Region-wise sales comparison.
+The dashboard includes interactive slicers to filter the analysis.
 
-Category and sub-category performance.
+- **Year:** View performance for a selected year, if included in the dashboard.
+- **Category:** Filter sales and profit by product category.
+- **Region:** Compare performance across regions.
+- **City:** Analyse sales and profit for selected cities.
 
-Sales vs. profit analysis.
+Select a slicer option to filter the connected PivotTables and charts. Use the clear-filter option to reset the selection.
 
-Discount vs. profit scatter plot.
+## 9. Limitations
 
-State-wise and city-wise sales analysis.
+- The dataset contains only Tamil Nadu in the State column.
+- Individual product names are not available; product analysis is limited to subcategories.
+- Payment method information is not available.
+- Order status, returns and cancellations are not available.
+- Fulfilment information is not available.
+- Discount analysis does not establish a cause-and-effect relationship with profit.
 
-Interactive slicers for Region, Category, State, and Year.
+## 10. Conclusion
 
-💡 Key Business Insights
-
-Different product categories contribute differently to total sales.
-
-Some products generate high sales but comparatively low profit.
-
-Discounts can influence overall profitability.
-
-Sales performance varies across geographical locations.
-
-High revenue does not always indicate high profitability.
-
-🚀 Business Recommendations
-
-Promote high-profit products.
-
-Optimize discount strategies.
-
-Improve low-performing regions.
-
-Focus on profitable categories.
-
-Review pricing for low-profit products.
-
-Maintain stock of best-selling products.
+The Supermart Grocery Sales Dashboard provides a clear view of supermarket sales, profit, category performance and regional trends. The analysis identifies strong-performing categories and regions while highlighting areas that may need improvement. It helps management understand business performance and make better decisions using the available sales data.
